@@ -5,9 +5,9 @@ This project is an under-development tool for scraping, downloading, and transla
 ## Features
 
 - **weverse_scrape**: Scrapes an entire group's Weverse Live catalog and outputs a `video_links.txt` file containing all video links
-- **weverse_dlt**: Downloads and translates videos from `video_links.txt`
+- **scripts/weverse_dlt.py**: Downloads and translates videos from `video_links.txt`
 - **weverse_chat_dump**: Dumps Weverse live/VOD chat to JSON for later subtitle rendering
-- **weverse_chat_ui**: PySide6 desktop app with Midnight and Paper appearances, automatic browser-session import, and a queue for multiple replay links. Downloads each video, exports replay chat, generates a Twitch-style ASS overlay, and burns it into a final MP4 when `ffmpeg` is available.
+- **weverse_dlt.py**: PySide6 desktop app with Midnight and Paper appearances, automatic browser-session import, and a queue for multiple replay links. Downloads each video, exports replay chat, generates a Twitch-style ASS overlay, and burns it into a final MP4 when `ffmpeg` is available.
 
 ## Requirements
 
@@ -82,10 +82,10 @@ Note: This workflow is outdated.
 3. **Launch Weverse Live Processor**:
 
     ```powershell
-    .\.venv\Scripts\python.exe .\weverse_chat_ui.py
+    .\.venv\Scripts\python.exe .\weverse_dlt.py
     ```
 
-    On Linux, use your Linux environment's `python weverse_chat_ui.py`. Windows and Linux virtual environments are not interchangeable.
+    On Linux, use your Linux environment's `python weverse_dlt.py`. Windows and Linux virtual environments are not interchangeable.
 
 4. **Connect your Weverse session** using either option:
 

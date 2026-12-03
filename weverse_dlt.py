@@ -31,7 +31,7 @@ def _format_import_error(exc: Exception) -> str:
         f"Error: {type(exc).__name__}: {exc}",
         "",
         "Launch the UI with the venv interpreter:",
-        r".\.venv\Scripts\python.exe .\weverse_chat_ui.py",
+        r".\.venv\Scripts\python.exe .\weverse_dlt.py",
         "",
         "Install missing packages:",
         "pip install -r requirements.txt",

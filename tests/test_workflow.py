@@ -8,7 +8,7 @@ from pathlib import Path
 
 import pytest
 
-import weverse_chat_ui as ui
+import weverse_dlt as ui
 
 
 def test_metadata_uses_temporary_scoped_cookies_not_command_line_credentials(monkeypatch):

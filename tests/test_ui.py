@@ -6,7 +6,7 @@ from PySide6.QtCore import Qt
 from PySide6.QtTest import QTest
 from PySide6.QtWidgets import QLineEdit
 
-import weverse_chat_ui as ui
+import weverse_dlt as ui
 
 
 LINKS = 'https://weverse.io/stayc/live/1\nhttps://weverse.io/stayc/live/2\nhttps://weverse.io/stayc/live/3'

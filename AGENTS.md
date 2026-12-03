@@ -14,7 +14,7 @@
 
 This is a Python 3.11 desktop and command-line project for downloading Weverse videos and producing subtitles and replay-chat overlays.
 
-- `weverse_chat_ui.py`: PySide6 UI and workflow orchestration, subprocess handling, progress, cancellation, and output artifacts.
+- `weverse_dlt.py`: PySide6 UI and workflow orchestration, subprocess handling, progress, cancellation, and output artifacts.
 - `styles/weverse_chat_ui.qss`: desktop UI styling.
 - `scripts/weverse_chat_dump.py`: paginated replay-chat API collection through yt-dlp and JSON output.
 - `scripts/weverse_chat_to_ass_twitch.py`: chat JSON conversion into Twitch-style ASS subtitles.
@@ -33,10 +33,10 @@ With the intended environment activated:
 
 ```sh
 python -m pip install -r requirements.txt
-python weverse_chat_ui.py
+python weverse_dlt.py
 ```
 
-On Windows, the UI can also be launched directly with `.\.venv\Scripts\python.exe .\weverse_chat_ui.py`.
+On Windows, the UI can also be launched directly with `.\.venv\Scripts\python.exe .\weverse_dlt.py`.
 
 Chrome is required for catalog scraping and the sign-in helper. Replay-chat collection uses yt-dlp's Weverse API support. `ffmpeg` enables video burn-in, `ffprobe` supplies video dimensions when available, and Nanum Gothic is the intended overlay font. WhisperX runs in the separate `whisperx_env` conda environment used by the older translation workflow.
 

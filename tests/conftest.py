@@ -18,7 +18,7 @@ def app(tmp_path_factory):
 
 @pytest.fixture
 def window(app):
-    from weverse_chat_ui import WeverseChatStudio
+    from weverse_dlt import WeverseChatStudio
     QSettings(QSettings.IniFormat, QSettings.UserScope, "weverse-dlt", "ReplayStudio").clear()
     studio = WeverseChatStudio()
     studio.show()

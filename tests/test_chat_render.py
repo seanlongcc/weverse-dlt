@@ -7,7 +7,7 @@ from PySide6.QtGui import QFontDatabase, QImage
 
 from scripts.weverse_chat_render import ChatRenderer, configure_fonts, render_timeline
 from scripts.weverse_chat_to_ass_twitch import load_chat_messages, name_color, render_chat_text
-import weverse_chat_ui as ui
+import weverse_dlt as ui
 
 
 @pytest.fixture

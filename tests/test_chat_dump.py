@@ -6,7 +6,7 @@ from types import SimpleNamespace
 import pytest
 
 from scripts import weverse_chat_dump as chat_dump
-import weverse_chat_ui as ui
+import weverse_dlt as ui
 
 
 def message(index):
